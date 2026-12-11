@@ -31,7 +31,7 @@ The supplied EasyEDA Pro projects contain the following individual board specifi
 | Sensing Sticky | [sensing_sticky_pcb.epro2](https://github.com/cat-Yu/sensorimotor-stickies/blob/main/PCB/Sensing_Sticky/sensing_sticky_pcb.epro2) | 15 × 15 mm | 2 (top and bottom) |
 | Feedback Sticky | [feedback_sticky_pcb.epro2](https://github.com/cat-Yu/sensorimotor-stickies/blob/main/PCB/Feedback_Sticky/feedback_sticky_pcb.epro2) | 15 × 15 mm | 2 (top and bottom) |
 
-These values are taken from the `ProDoc_V1-SENSE_2026-08-03` and `ProDoc_V1-FEEDBACK_2026-08-03` projects: both board outlines are 590.5512 mil (15 mm) square, and their inner copper layers are disabled. These project files describe individual boards; panelization can be configured when placing the manufacturing order.
+These values were checked against the `ProDoc_V1-SENSE_2026-08-03` and `ProDoc_V1-FEEDBACK_2026-12-11` projects at [repository revision 831ccfb](https://github.com/cat-Yu/sensorimotor-stickies/tree/831ccfbeb1e82d2a4e4b7b72782032b3b7bc42d4/PCB): both board outlines are 590.5512 mil (15 mm) square, and their inner copper layers are disabled. These project files describe individual boards; panelization can be configured when placing the manufacturing order.
 
 :::info[The screenshots show panelized orders]
 Catherine ordered the boards in panels. The **71 × 71 mm** (Sensing) and **81 × 71 mm** (Feedback) dimensions in the screenshots are panel dimensions; each individual Sticky board is **15 × 15 mm**. This explains the size difference when JLCPCB detects an individual board from the supplied project.
