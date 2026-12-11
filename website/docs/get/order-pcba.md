@@ -22,7 +22,7 @@ The screenshots below show example orders. For the Sensing and Feedback boards, 
 
 ## Sensing & Feedback Stickies
 
-### Board size and copper layers
+### Individual board size, panel size, and copper layers
 
 The supplied EasyEDA Pro projects contain the following individual board specifications:
 
@@ -31,11 +31,15 @@ The supplied EasyEDA Pro projects contain the following individual board specifi
 | Sensing Sticky | [sensing_sticky_pcb.epro2](https://github.com/cat-Yu/sensorimotor-stickies/blob/main/PCB/Sensing_Sticky/sensing_sticky_pcb.epro2) | 15 × 15 mm | 2 (top and bottom) |
 | Feedback Sticky | [feedback_sticky_pcb.epro2](https://github.com/cat-Yu/sensorimotor-stickies/blob/main/PCB/Feedback_Sticky/feedback_sticky_pcb.epro2) | 15 × 15 mm | 2 (top and bottom) |
 
-These values are taken from the `ProDoc_V1-SENSE_2026-08-03` and `ProDoc_V1-FEEDBACK_2026-08-03` projects: both board outlines are 590.5512 mil (15 mm) square, and their inner copper layers are disabled. Panelization is disabled in both projects.
+These values are taken from the `ProDoc_V1-SENSE_2026-08-03` and `ProDoc_V1-FEEDBACK_2026-08-03` projects: both board outlines are 590.5512 mil (15 mm) square, and their inner copper layers are disabled. These project files describe individual boards; panelization can be configured when placing the manufacturing order.
 
-:::warning[The order screenshots differ from the supplied projects]
-The screenshots below list **4 layers** and dimensions of **71 × 71 mm** (Sensing) and **81 × 71 mm** (Feedback). Those values do not match the supplied individual board designs. A JLCPCB detection of **2 layers, 15 × 15 mm** is consistent with these projects; do not override it simply to match the screenshots. Check the exported Gerbers against the project revision you are ordering, and confirm any intended panelization separately.
+:::info[The screenshots show panelized orders]
+Catherine ordered the boards in panels. The **71 × 71 mm** (Sensing) and **81 × 71 mm** (Feedback) dimensions in the screenshots are panel dimensions; each individual Sticky board is **15 × 15 mm**. This explains the size difference when JLCPCB detects an individual board from the supplied project.
+
+For an individual-board order, keep the detected **15 × 15 mm** dimensions. For a panelized order, configure the panel arrangement, spacing, and edge rails for your order, and check both the panel quantity and the total number of individual boards.
 :::
+
+The screenshots also show **4 layers**, while the supplied projects have **2 copper layers**. Panelization does not change the copper-layer count. Check the exported Gerbers against the project revision you are ordering; do not change the detected layer count simply to match the screenshots.
 
 <div style={{display: 'flex', gap: '1rem', flexWrap: 'wrap'}}>
 <img
